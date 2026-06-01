@@ -1,11 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Filtro de productos</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
-    
+    <header>
+        <h1>Panadería el tano</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="destacados.html">Destacados</a>
+            <a href="listado.html">Listado</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Filtro de productos</h2>
+        <div class="botones-filtro">
+            <button id="btn-todos" class="btn-filtro">Mostrar todos</button>
+            <button id="btn-sin-gluten" class="btn-filtro">Solo sin gluten</button>
+        </div>
+
+        <div id="contenedor-listado" class="grid-tarjetas"></div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Panadería del tano. Derechos reservados</p>
+    </footer>
+    <script src="js/listado.js"></script>
 </body>
+
 </html>
