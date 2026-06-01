@@ -1,0 +1,101 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fffaf0;
+  color: #6b5b4d;
+}
+
+header {
+  background-color: #e8d8c3;
+  color: #5c4b3b;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: #5c4b3b;
+  text-decoration: none;
+  margin: 0 50px;
+  font-weight: bold;
+  padding: 5px 10px;
+}
+
+nav a:hover {
+  background-color: #d9c5ab;
+  border-radius: 4px;
+}
+
+.bienvenida {
+  text-align: center;
+  color: #5c4b3b;
+  margin-bottom: 20px;
+}
+
+.container {
+  max-width: 820px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fffdf8;
+  border: 3px solid #ede0d4;
+  border-radius: 7px;
+}
+
+button {
+  background-color: #d9c5ab;
+  color: #816e5c;
+  border: 0;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #cbb497;
+}
+
+.resultado {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #8b7355;
+}
+
+.caja {
+  margin: 20px;
+  padding: 15px;
+  border: 2px solid #d9c5ab;
+  background-color: #faf4ec;
+  border-radius: 8px;
+  text-align: center;
+}
+.tarjeta,
+.bloque-producto {
+  display: inline-block;
+  vertical-align: top;
+  width: 200px;
+  margin: 10px;
+  background: #fffdf8;
+  border: 1px solid #ede0d4;
+  padding: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.tarjeta:hover {
+  border-color: #cbb497;
+}
+
+.tarjeta.seleccionada {
+  border: 2px solid #cbb497;
+  background-color: #f6eee3;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  background-color: #d9c5ab;
+  color: #5c4b3b;
+}
